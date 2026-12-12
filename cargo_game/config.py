@@ -334,7 +334,7 @@ class StaticGameConfig(GameConfig):
 
 
     value_scale: float = 50.0            # returns are about -50..+12.5
-    num_episodes: int = 2000
+    num_episodes: int = 500
     mcts_simulations: int = 300
     num_tunnels: int = 18
     tunnel_length: int = 18
